@@ -1,0 +1,6 @@
+{
+  "name": "YumYard",
+  "description": "YumYard Fast Food Restaurant - An immersive, premium landing page experience featuring a delicious interactive meal builder, dynamic category-based menu, custom chef showcases, and real-time feast planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
